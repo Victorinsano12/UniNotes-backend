@@ -109,7 +109,7 @@ Los pasos están en `DESPLIEGUE_NUBE.md`.
 | Docente | 2000000001 | docente123 | Laura Gómez, con módulos, estudiantes y notas |
 | Docente | 2000000002 | 2000000002 | Carlos Pérez, primer ingreso |
 | Docente | 2000000003 a 2000000006 | la misma cédula | Docentes sin módulos, para probar Asignar docentes |
-| Estudiante | 1100000001 | estudiante123 | Ana Torres, con notas, actividades y apuntes |
+| Estudiante | 1100000001 | estudiante123 | Ana Torres, con notas, actividades y apuntes. |
 | Estudiante | 1100000002 | 1100000002 | Juan Herrera, primer ingreso |
 | Estudiante | 1100000003 | 1100000003 | María López, primer ingreso |
 
