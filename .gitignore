@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+uploads/
+*.db
+.idea/
+.vscode/
+
+uninotes_nube.zip
+*.zip
